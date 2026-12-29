@@ -16,7 +16,7 @@ Personal productivity and media tools, each named after a tarot card.
 | [world-builder](https://github.com/CH14M00N/world-builder) | The World | Story world builder | Active |
 | [image-tagger](https://github.com/CH14M00N/image-tagger) | Judgement | Keyboard-driven image tagger | Planned |
 | [video-recorder](https://github.com/CH14M00N/video-recorder) | The Chariot | Multi-track video recorder | Planned |
-| [diary](https://github.com/CH14M00N/diary) | The Moon | Local-first diary | Planned |
+| [diary](https://github.com/CH14M00N/diary) | The Sun | Local-first diary | Planned |
 | [watchlist-tracker](https://github.com/CH14M00N/watchlist-tracker) | The Star | Media watchlist tracker | Planned |
 | [video-editor](https://github.com/CH14M00N/video-editor) | The Magician | Tree-based video editor | Planned |
 | [audio-editor](https://github.com/CH14M00N/audio-editor) | The Empress | Audio editor and DAW | Planned |
