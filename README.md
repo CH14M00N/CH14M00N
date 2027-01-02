@@ -22,10 +22,10 @@ For collecting things and sorting them.
 
 | Card | App | What it does | Status |
 |------|-----|--------------|--------|
-| VIII · Strength | Bulk downloader | Paste a list of links to save video or audio from YouTube and 1,000+ other sites. | Planned |
+| VIII · Strength | Bulk downloader | Paste a list of links to save video or audio from YouTube and 1,000+ other sites. | **Active** |
 | IX · The Hermit | Text extractor | Turn a screen recording of a chat into a text transcript. | Planned |
 | XI · Justice | Media categorizer | Group similar photos and videos, then sort them into folders by category. | Planned |
-| XVII · The Star | Watchlist tracker | Track the films, shows and anime you want to watch, where you left off and when the next episode airs. | Planned |
+| XVII · The Star | Watchlist tracker | Track the films, shows and anime you want to watch, where you left off and when the next episode airs. | **Active** |
 | XX · Judgement | Image tagger | Tag, group and filter images with keyboard shortcuts. | Planned |
 
 ## Run
@@ -37,9 +37,9 @@ For work and the rest of the day.
 | IV · The Emperor | Agent orchestrator | Run coding agents like Claude and Codex on your PC, and follow them from your phone. | **Active** |
 | V · The Hierophant | Password manager | Keep passwords and 2FA codes in an encrypted vault on your own device. | Planned |
 | X · The Wheel | Git client | See every branch on one graph. Commit, merge, rebase and resolve conflicts from there. | Planned |
-| XIV · Temperance | To-do list | Plan tasks, habits and notes, with reminders and a pomodoro timer. Works offline, no account needed. | Planned |
+| XIV · Temperance | To-do list | Plan tasks, habits and notes, with reminders and a pomodoro timer. Works offline, no account needed. | **Active** |
 | XIX · The Sun | Diary | Write a private diary that stays on your device. | Planned |
 
 ## Moon Deck
 
-XVIII · The sixteenth app looks after the other fifteen. It links your devices and manages the apps on them. Planned.
+XVIII · The sixteenth app looks after the other fifteen. It links your devices and manages the apps on them. **Active.**
